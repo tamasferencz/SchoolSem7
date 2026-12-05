@@ -1,0 +1,7 @@
+program m
+    integer a;
+begin
+    a := 4;
+    write(min(7, 3));
+    write(min(2, a * 2));
+end

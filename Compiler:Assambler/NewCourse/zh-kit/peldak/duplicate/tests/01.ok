@@ -1,0 +1,9 @@
+program d
+    integer a;
+begin
+    a := 1;
+    duplicate write(a);
+    duplicate a := a * 2;
+    write(a);
+    duplicate duplicate write(0);
+end

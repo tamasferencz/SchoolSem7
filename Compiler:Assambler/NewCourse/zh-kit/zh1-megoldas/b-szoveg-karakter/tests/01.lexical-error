@@ -1,0 +1,7 @@
+program p
+    string s;
+    char c;
+begin
+    s := "nincs lezarva;
+    c := 'a';
+end

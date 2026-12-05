@@ -1,0 +1,7 @@
+program p
+    integer x;
+    boolean b;
+begin
+    x := 5;
+    b := x in [1 .. ];
+end

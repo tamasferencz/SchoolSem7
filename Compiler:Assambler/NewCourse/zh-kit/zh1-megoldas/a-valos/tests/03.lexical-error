@@ -1,0 +1,5 @@
+program p
+    real r;
+begin
+    r := 12,360000;
+end

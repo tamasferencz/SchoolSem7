@@ -1,0 +1,6 @@
+program rossz
+    integer a;
+begin
+    a := 1;
+    inc x;
+end

@@ -1,0 +1,9 @@
+program forpelda
+    integer i;
+    integer n;
+begin
+    n := 5;
+    for i := 1 to n do
+        write(i * i);
+    done
+end

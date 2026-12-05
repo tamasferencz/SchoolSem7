@@ -1,0 +1,9 @@
+program rep
+    integer i;
+begin
+    i := 1;
+    repeat
+        write(i);
+        i := i + 1;
+    until 3 < i;
+end

@@ -1,0 +1,5 @@
+program rossz
+    integer a;
+begin
+    a := duplicate 3;
+end

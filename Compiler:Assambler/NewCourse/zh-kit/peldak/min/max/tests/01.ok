@@ -1,0 +1,7 @@
+program m
+    integer a;
+begin
+    a := 7;
+    write(max(a, 3));
+    write(max(2, a * 2));
+end

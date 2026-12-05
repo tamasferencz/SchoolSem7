@@ -1,0 +1,6 @@
+program rossz
+    boolean b;
+begin
+    b := true;
+    inc b;
+end

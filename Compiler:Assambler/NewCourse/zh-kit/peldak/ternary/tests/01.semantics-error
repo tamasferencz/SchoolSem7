@@ -1,0 +1,6 @@
+program rossz
+    integer a;
+begin
+    a := 5;
+    write((a ? 1 : 2));
+end

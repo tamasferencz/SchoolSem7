@@ -1,0 +1,6 @@
+program p
+    integer n;
+    real r;
+begin
+    n := int r;
+end

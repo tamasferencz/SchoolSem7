@@ -1,0 +1,5 @@
+program p
+    real 5;
+begin
+    skip;
+end

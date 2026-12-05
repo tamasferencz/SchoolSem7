@@ -1,0 +1,8 @@
+program i
+    integer a;
+begin
+    a := 5;
+    inc a;
+    inc a;
+    write(a);
+end

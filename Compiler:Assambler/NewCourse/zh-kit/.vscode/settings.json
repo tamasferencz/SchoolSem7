@@ -1,0 +1,18 @@
+{
+  "files.eol": "\n",
+  "files.associations": {
+    "*.y": "cpp",
+    "*.l": "cpp",
+    "*.ih": "cpp",
+    "*.ok": "plaintext",
+    "*error": "plaintext"
+  },
+  "C_Cpp.errorSquiggles": "disabled",
+  "files.exclude": {
+    "**/lex.yy.cc": true,
+    "**/parse.cc": true,
+    "**/Parserbase.h": true,
+    "**/while": true,
+    "**/.DS_Store": true
+  }
+}

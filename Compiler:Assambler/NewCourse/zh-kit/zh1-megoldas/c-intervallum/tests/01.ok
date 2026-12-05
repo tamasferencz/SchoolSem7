@@ -1,0 +1,17 @@
+program inter
+    integer x;
+    integer a;
+    integer b;
+    integer c;
+    integer d;
+    boolean l;
+begin
+    x := 5;
+    l := x in [1 .. 10];
+    l := (a+b) in [c .. d*2];
+    l := x in [1..10] and true;
+    l := x + 1 in [0 .. 100];
+    if x in [a .. b] then
+        write(x);
+    endif
+end

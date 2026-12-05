@@ -1,0 +1,15 @@
+program szoveg
+    string s;
+    string t;
+    char c;
+    integer n;
+begin
+    s := "Hello, world! 123 ' + - ok";
+    c := 'a';
+    t := s + "!";
+    t := s + c;
+    n := length(t);
+    c := ' ';
+    s := "";
+    write(n);
+end

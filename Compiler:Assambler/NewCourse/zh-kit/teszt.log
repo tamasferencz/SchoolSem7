@@ -1,0 +1,56 @@
+[1m### shift[0m
+[1;32mPASS[0m  01.ok                        vart: OK              kapott: OK              kimenet: 12  (= vart)
+[1;32mPASS[0m  01.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 5: 5: Type error.  
+[1;32mOSSZESEN: 2/2 PASS[0m
+
+[1m### const[0m
+[1;32mPASS[0m  01.ok                        vart: OK              kapott: OK              kimenet: 12 12 true  (= vart)
+[1;32mPASS[0m  01.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 5: Undeclared variable: i  
+[1;32mPASS[0m  02.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 8: Const variable assigned twice. 
+[1;32mOSSZESEN: 3/3 PASS[0m
+
+[1m### default_value[0m
+[1;32mPASS[0m  01.ok                        vart: OK              kapott: OK              kimenet: 14 28  (= vart)
+[1;32mPASS[0m  01.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 2: 2: Type error.  
+[1;32mPASS[0m  02.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 3: 3: Type error.  
+[1;32mPASS[0m  03.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 2: Undeclared variable: a  
+[1;32mOSSZESEN: 4/4 PASS[0m
+
+[1m### int-array[0m
+[1;32mPASS[0m  01.ok                        vart: OK              kapott: OK              kimenet: 0  (= vart)
+[1;32mPASS[0m  01.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 5: Not an array. 
+[1;32mPASS[0m  02.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 5: 5: Type error.  
+[1;32mOSSZESEN: 3/3 PASS[0m
+
+[1m### for[0m
+[1;32mPASS[0m  01.ok                        vart: OK              kapott: OK              kimenet: 1 4 9 16 25  (= vart)
+[1;32mPASS[0m  01.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 5: 5: Type error.  
+[1;32mPASS[0m  02.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 5: 5: Type error.  
+[1;32mPASS[0m  03.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 5: Undeclared variable: x  
+[1;32mOSSZESEN: 4/4 PASS[0m
+
+[1m### repeat[0m
+[1;32mPASS[0m  01.ok                        vart: OK              kapott: OK              kimenet: 1 2 3  (= vart)
+[1;32mPASS[0m  01.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 7: 7: Type error.  
+[1;32mPASS[0m  01.syntax-error              vart: SYNTAX ERROR    kapott: SYNTAX ERROR    Line 5: Line 5: Syntax error. 
+[1;32mOSSZESEN: 3/3 PASS[0m
+
+[1m### ternary[0m
+[1;32mPASS[0m  01.ok                        vart: OK              kapott: OK              kimenet: 1 false 10  (= vart)
+[1;32mPASS[0m  01.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 5: 5: Type error.  
+[1;32mPASS[0m  01.syntax-error              vart: SYNTAX ERROR    kapott: SYNTAX ERROR    Line 5: Line 5: Syntax error. 
+[1;32mPASS[0m  02.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 5: 5: Type error.  
+[1;32mOSSZESEN: 4/4 PASS[0m
+
+[1m### max[0m
+[1;32mPASS[0m  01.ok                        vart: OK              kapott: OK              kimenet: 7 14  (= vart)
+[1;32mPASS[0m  01.semantics-error           vart: SEMANTIC ERROR  kapott: SEMANTIC ERROR  Line 5: 5: Type error.  
+[1;32mPASS[0m  01.syntax-error              vart: SYNTAX ERROR    kapott: SYNTAX ERROR    Line 5: Line 5: Syntax error. 
+[1;32mOSSZESEN: 3/3 PASS[0m
+
+[1m### duplicate[0m
+[1;32mPASS[0m  01.ok                        vart: OK              kapott: OK              kimenet: 1 1 4 0 0 0 0  (= vart)
+[1;32mPASS[0m  01.syntax-error              vart: SYNTAX ERROR    kapott: SYNTAX ERROR    Line 4: Line 4: Syntax error. 
+[1;32mPASS[0m  02.syntax-error              vart: SYNTAX ERROR    kapott: SYNTAX ERROR    Line 5: Line 5: Syntax error. 
+[1;32mOSSZESEN: 3/3 PASS[0m
+

@@ -1,0 +1,7 @@
+program rossz
+    integer i;
+begin
+    repeat
+        i := i + 1;
+    3 < i;
+end

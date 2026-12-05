@@ -1,0 +1,34 @@
+#!/bin/bash
+# ZH-kit belepesi pont (a Macen fut). Hasznalat: ./zh <parancs> [utvonal]
+KIT="$(cd "$(dirname "$0")" && pwd)"
+IMG=fordprog-kit
+
+rel() {  # abszolut Mac-utvonalbol a kit-hez relativ utvonal
+    case "$1" in
+        "$KIT"/*) echo "${1#$KIT/}" ;;
+        *) echo "$1" ;;
+    esac
+}
+dock() {
+    docker run --rm -it --platform linux/amd64 \
+        --mount "type=bind,source=$KIT,target=/kit" -w /kit "$IMG" "$@"
+}
+
+cmd="$1"; shift
+case "$cmd" in
+    build) docker build --platform linux/amd64 -t "$IMG" "$KIT/docker" ;;
+    shell) dock bash ;;
+    run)   dock bash /kit/scripts/run.sh "$(rel "$1")" ;;
+    test)  dock bash /kit/scripts/test-all.sh "$(rel "$1")" ;;
+    asm)   dock bash /kit/scripts/run.sh "$(rel "$1")" asm ;;
+    pack)  bash "$KIT/scripts/pack.sh" "$(rel "$1")" ;;
+    *)
+        echo "Hasznalat:"
+        echo "  ./zh build                 Docker image elkeszitese (egyszer kell)"
+        echo "  ./zh run  <tesztfajl>      make + forditas + futtatas egy teszten"
+        echo "  ./zh asm  <tesztfajl>      csak a generalt assemblyt mutatja"
+        echo "  ./zh test <mappa>          a mappa osszes tesztje"
+        echo "  ./zh shell                 bash a kontenerben (/kit)"
+        echo "  ./zh pack <mappa>          make clean + zip + ellenorzes a beadas/ mappaba"
+        ;;
+esac

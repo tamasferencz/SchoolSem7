@@ -1,0 +1,6 @@
+program rossz
+    integer a;
+begin
+    a := 4;
+    write(true <= a);
+end

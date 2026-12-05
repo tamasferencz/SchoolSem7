@@ -1,0 +1,8 @@
+program le
+    integer a;
+begin
+    a := 4;
+    write(3 <= 5);
+    write(5 <= 3);
+    write(a <= 4);
+end

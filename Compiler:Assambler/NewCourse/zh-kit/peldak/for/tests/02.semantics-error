@@ -1,0 +1,7 @@
+program rossz
+    integer i;
+begin
+    for i := 1 to true do
+        write(i);
+    done
+end

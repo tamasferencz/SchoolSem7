@@ -1,0 +1,51 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ZH: futtasd ezt a tesztet",
+      "detail": "Nyiss meg egy tesztfajlt (tests/...), majd Cmd+Shift+B",
+      "type": "shell",
+      "command": "bash \"${workspaceFolder}/zh\" run \"${relativeFile}\"",
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "focus": true, "panel": "shared", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "ZH: osszes teszt ebben a feladatban",
+      "detail": "Barmelyik fajl legyen nyitva a feladat mappajabol",
+      "type": "shell",
+      "command": "bash \"${workspaceFolder}/zh\" test \"${relativeFileDirname}\"",
+      "presentation": { "reveal": "always", "focus": true, "panel": "shared", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "ZH: generalt assembly ennel a tesztnel",
+      "type": "shell",
+      "command": "bash \"${workspaceFolder}/zh\" asm \"${relativeFile}\"",
+      "presentation": { "reveal": "always", "focus": true, "panel": "shared", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "ZH: shell a kontenerben",
+      "type": "shell",
+      "command": "bash \"${workspaceFolder}/zh\" shell",
+      "presentation": { "reveal": "always", "focus": true, "panel": "dedicated" },
+      "problemMatcher": []
+    },
+    {
+      "label": "ZH: beadas (becsomagolas)",
+      "detail": "Barmelyik fajl legyen nyitva a feladat mappajabol",
+      "type": "shell",
+      "command": "bash \"${workspaceFolder}/zh\" pack \"${relativeFileDirname}\"",
+      "presentation": { "reveal": "always", "focus": true, "panel": "shared", "clear": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "ZH: Docker image elkeszitese (egyszer)",
+      "type": "shell",
+      "command": "bash \"${workspaceFolder}/zh\" build",
+      "presentation": { "reveal": "always", "focus": true, "panel": "shared" },
+      "problemMatcher": []
+    }
+  ]
+}

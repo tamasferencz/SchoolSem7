@@ -1,0 +1,10 @@
+program tern
+    integer a;
+    boolean b;
+begin
+    a := 5;
+    write((a < 10 ? 1 : 2));
+    b := (false ? true : false);
+    write(b);
+    write((true ? a * 2 : 0));
+end

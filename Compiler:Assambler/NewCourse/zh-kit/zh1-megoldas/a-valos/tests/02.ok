@@ -1,0 +1,9 @@
+program p
+    real r;
+begin
+    r := 18,25;
+    r := 100,;
+    r := 32,008;
+    r := 0,15;
+    r := 0,;
+end
